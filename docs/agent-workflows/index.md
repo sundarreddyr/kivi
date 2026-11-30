@@ -1,8 +1,8 @@
 ---
 created_at: "2026-11-16T12:49:36+05:30"
 created_by: "Codex / primary implementation session"
-updated_at: "2026-11-16T14:25:21+05:30"
-updated_by: "Codex / pointer-instructions session"
+updated_at: "2026-11-30T08:32:08+05:30"
+updated_by: "Codex / Pi harness alignment session"
 ---
 
 # Agent workflows
@@ -22,3 +22,10 @@ Owner: Senior Engineer; QA/Advisor review. Read only the workflow/template relev
 
 - [0011-revision-bound-evidence](0011-revision-bound-evidence.md)
 - [0012-recovery-and-outcome-checks](0012-recovery-and-outcome-checks.md)
+
+- [0013-advisor-code-review](0013-advisor-code-review.md)
+- [0014-google-java-style](0014-google-java-style.md)
+
+- [0015-project-directories](0015-project-directories.md)
+
+- [0016-pi-resources](0016-pi-resources.md)

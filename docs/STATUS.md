@@ -1,16 +1,14 @@
 ---
 created_at: "2026-11-14T11:56:05+05:30"
 created_by: "Codex"
-updated_at: "2026-11-16T14:37:42+05:30"
-updated_by: "Codex / publication-preparation session"
+updated_at: "2026-11-30T08:08:00+05:30"
+updated_by: "Codex / modular-monolith-restructure session"
 ---
 
 # Current handover
 
-Status: documentation setup; no active spec or implementation milestone. Owner will define the first spec in docs/specs/. Earlier product drafts/decisions are archived and are not active authority. Existing runtime scaffold is preserved.
-
-1. Scope: documentation-only public publication preparation on chore/repository-skeleton; commits/push status must be checked in Git.
-2. Instructions/templates: [workflows](agent-workflows/index.md); no active [spec](specs/index.md).
-3. Decisions and limitations: [publication preparation](governance/0004-publication-preparation.md).
-4. Required gates: exact-candidate Advisor review, <=20-path units, structural checks; remote push is blocked until authenticated Git network access is available.
-5. Next: complete authorized publication, then wait for the owner-defined first spec; no product implementation yet.
+1. Status: owner-authorized source restructuring is complete in the working tree; [SPEC-0001](specs/0001-household-user-crud.md) and [PLAN-0001](exec-plans/active/0001-household-user-crud/plan.md) remain drafts for CRUD/migration behavior.
+2. The flat reactor has `common`, `kitchen`, and `wardrobe` at its root with `ai.kivi` coordinates; existing persistence is now in `ai.kivi.common.persistence`. No schema or API behavior was enabled.
+3. Root `mvn test`/`mvn install -DskipTests` and direct dev-mode startup for all three modules have run; no commit/push occurred and independent QA/Advisor reviews remain pending.
+4. Next: resolve CRUD scope, removal, identity/permissions, database/baseline and toolchain/contract decisions before behavior work. Full evidence: [work log](exec-plans/active/0001-household-user-crud/work-log.md) and [local startup](development/0001-local-startup.md).
+5. Cart/order/voice remain follow-on specs; migration recovery rehearsal and independent QA/Advisor reviews are pending.

@@ -1,8 +1,8 @@
 ---
 created_at: "2026-11-14T11:56:05+05:30"
 created_by: "Codex"
-updated_at: "2026-11-16T14:29:54+05:30"
-updated_by: "Codex / documentation-layout session"
+updated_at: "2026-11-30T08:32:08+05:30"
+updated_by: "Codex / Pi harness alignment session"
 ---
 
 # Working in Kivi
@@ -16,11 +16,20 @@ updated_by: "Codex / documentation-layout session"
 ## Documentation location and feature lookup
 All documentation lives under docs/ except root AGENTS.md, ARCHITECTURE.md, CLAUDE.md and README.md. No root index.md or per-package source indexes are required. Keep indexes for documentation directories; code is mapped through [codebase navigation](docs/codebase-map/index.md). Module-specific instructions/designs stay under docs/ and must be explicitly loaded for the task. Use scoped symbol/path search, inspect callers and tests, and expand lookup when evidence shows cross-module impact; planned edit scope does not limit review scope.
 
+## Pi-discoverable resources
+Pi discovers the on-demand [workflow router](.pi/skills/kivi-workflow/SKILL.md) and the `/kivi-plan` and `/kivi-review` prompt templates in `.pi/prompts/`. They are convenience entry points only: this file and `docs/agent-workflows/` remain the authoritative policies. Do not create Pi hooks, commands, or rules; add a `.pi/extensions` automation only after concrete owner approval. See the [Pi resource mapping](docs/agent-workflows/0016-pi-resources.md).
+
+## Project location and directory naming
+Use dedicated home-folder project roots: ~/BackEndProjects for backend and ~/FrontEndProjects for frontend. Do not create coding projects in default ChatGPT/Codex paths. New project/subdirectory names use lowercase kebab-case without spaces, except explicit owner names or language/tool-required conventions. Kivi migration to ~/BackEndProjects/kivi is pending destination access; do not claim it moved. Follow [directory and migration rules](docs/agent-workflows/0015-project-directories.md).
+
 ## Current authorization
-Documentation setup only. No active product spec exists. Do not invent a spec, accept product design decisions, change runtime code, or implement a feature until the owner supplies the first spec. Historical drafts in docs/archive are not instructions. Existing scaffold is observed state, not a newly accepted architecture.
+The owner has authorized household-memory vision and modular-monorepo architecture planning for Kitchen and Wardrobe; see [vision and proposed boundaries](docs/design-docs/0001-household-memory-vision.md). On 2026-11-30, the owner additionally authorized the flat `common`/`kitchen`/`wardrobe` Maven source layout, `ai.kivi` group/package names, relocation of existing persistence to Common, YAML configuration, and independently bootable Quarkus dev modules. This does not approve provider integrations, a production deployment split, database migration, or the detailed [household/user CRUD draft](docs/specs/0001-household-user-crud.md); that spec and its milestone remain pending owner decisions and approval. Prior bounded authorization covers the minimal Quarkus main and Hibernate entity mappings for households, household members, users, roles, role permissions and user roles. Further behavior work requires approved specs/plans. Historical drafts in docs/archive remain historical, not reactivated. Proposed module guidance stays under docs/modules/<module>/ and must be explicitly loaded; retain one shared root policy.
 
 ## Non-negotiable rules
 - Follow [workflows](docs/agent-workflows/index.md). Senior Engineer implements; QA independently verifies acceptance/integration/regression; Advisor independently reviews the whole proposed PR before commit. Do not review after every file edit.
+- Advisor follows [detailed code-review criteria](docs/agent-workflows/0013-advisor-code-review.md). All maintained Java changes MUST follow [Google Java Style](docs/agent-workflows/0014-google-java-style.md); report formatter/manual-check evidence honestly.
+- Use `lowerCamelCase` for Java fields, methods, parameters, and local variables, including entity fields such as `createdAt`, `createdBy`, `lastModifiedAt`, and `lastModifiedBy`. Use `UpperCamelCase` for Java types and follow Google Java Style for package names and constants.
+- Use plural `snake_case` SQL table names, `snake_case` SQL column names, and singular Java entity types such as `User` for `users`.
 - Consult Advisor during implementation only for doubt, unclear instructions, or anomalies. Stop dependent work and ask the owner after at most two unresolved resolution attempts. Never fabricate another agent's review.
 - Each spec defines observable acceptance; each plan is a milestone with PR units, checklists, dependencies, recovery, migration safety, and evidence.
 - Default PR limit: 20 changed tracked paths against its base. Exception: 21–25 only to finish one coherent workable unit, with recorded reason and Advisor agreement. Never exceed 25 after initial commit. Tests, docs, generated files, renames, and deletions count.

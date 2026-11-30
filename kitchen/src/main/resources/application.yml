@@ -1,0 +1,12 @@
+# Kitchen starts independently while shared persistence is not yet activated.
+quarkus:
+  application:
+    name: kivi-kitchen
+  datasource:
+    db-kind: mysql
+    devservices:
+      enabled: false
+  hibernate-orm:
+    active: false
+    schema-management:
+      strategy: none

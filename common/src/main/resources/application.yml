@@ -1,0 +1,12 @@
+# Persistence remains disabled until its schema migration milestone is approved.
+quarkus:
+  application:
+    name: kivi-common
+  datasource:
+    db-kind: mysql
+    devservices:
+      enabled: false
+  hibernate-orm:
+    active: false
+    schema-management:
+      strategy: none
