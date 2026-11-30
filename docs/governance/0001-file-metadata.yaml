@@ -1,7 +1,7 @@
 created_at: "2026-11-16T12:49:36+05:30"
 created_by: "Codex / primary implementation session"
-updated_at: "2026-11-16T14:29:54+05:30"
-updated_by: "Codex / documentation-layout session"
+updated_at: "2026-11-30T08:32:08+05:30"
+updated_by: "Codex / Pi harness alignment session"
 provenance_note: "Historical identity/time is Git author attribution, not proof of the original editing tool or operator."
 files:
   ".gitignore":
@@ -9,36 +9,76 @@ files:
     created_by: "Codex"
     updated_at: "2026-11-16T14:29:54+05:30"
     updated_by: "Codex / documentation-layout session"
-  "apps/backend/pom.xml":
+  ".pi/settings.json":
+    created_at: "2026-11-24T16:56:40+05:30"
+    created_by: "Pi coding assistant"
+    updated_at: "2026-11-24T16:56:40+05:30"
+    updated_by: "Pi coding assistant"
+  ".pi/prompts/kivi-plan.md":
+    created_at: "2026-11-30T08:32:08+05:30"
+    created_by: "Codex / Pi harness alignment session"
+    updated_at: "2026-11-30T08:32:08+05:30"
+    updated_by: "Codex / Pi harness alignment session"
+  ".pi/prompts/kivi-review.md":
+    created_at: "2026-11-30T08:32:08+05:30"
+    created_by: "Codex / Pi harness alignment session"
+    updated_at: "2026-11-30T08:32:08+05:30"
+    updated_by: "Codex / Pi harness alignment session"
+  ".pi/skills/kivi-workflow/SKILL.md":
+    created_at: "2026-11-30T08:32:08+05:30"
+    created_by: "Codex / Pi harness alignment session"
+    updated_at: "2026-11-30T08:32:08+05:30"
+    updated_by: "Codex / Pi harness alignment session"
+  "common/pom.xml":
     created_at: "2026-11-14T11:56:05+05:30"
     created_by: "Codex"
-    updated_at: "2026-11-14T11:56:05+05:30"
-    updated_by: "Codex"
-  "apps/backend/src/main/java/dev/kivi/backend/package-info.java":
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
+  "common/src/main/java/ai/kivi/common/package-info.java":
     created_at: "2026-11-14T11:56:05+05:30"
     created_by: "Codex"
-    updated_at: "2026-11-14T11:56:05+05:30"
-    updated_by: "Codex"
-  "apps/backend/src/main/resources/application.properties":
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
+  "common/src/main/resources/application.yml":
     created_at: "2026-11-14T11:56:05+05:30"
     created_by: "Codex"
-    updated_at: "2026-11-14T11:56:05+05:30"
-    updated_by: "Codex"
-  "modules/kitchen/pom.xml":
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
+  "kitchen/pom.xml":
     created_at: "2026-11-14T11:56:05+05:30"
     created_by: "Codex"
-    updated_at: "2026-11-14T11:56:05+05:30"
-    updated_by: "Codex"
-  "modules/kitchen/src/main/java/dev/kivi/kitchen/package-info.java":
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
+  "kitchen/src/main/java/ai/kivi/kitchen/package-info.java":
     created_at: "2026-11-14T11:56:05+05:30"
     created_by: "Codex"
-    updated_at: "2026-11-14T11:56:05+05:30"
-    updated_by: "Codex"
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
+  "kitchen/src/main/resources/application.yml":
+    created_at: "2026-11-30T08:00:38+05:30"
+    created_by: "Codex / modular-monolith-restructure session"
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
   "pom.xml":
     created_at: "2026-11-14T11:56:05+05:30"
     created_by: "Codex"
-    updated_at: "2026-11-14T11:56:05+05:30"
-    updated_by: "Codex"
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
+  "wardrobe/pom.xml":
+    created_at: "2026-11-30T08:00:38+05:30"
+    created_by: "Codex / modular-monolith-restructure session"
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
+  "wardrobe/src/main/java/ai/kivi/wardrobe/package-info.java":
+    created_at: "2026-11-30T08:00:38+05:30"
+    created_by: "Codex / modular-monolith-restructure session"
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
+  "wardrobe/src/main/resources/application.yml":
+    created_at: "2026-11-30T08:00:38+05:30"
+    created_by: "Codex / modular-monolith-restructure session"
+    updated_at: "2026-11-30T08:00:38+05:30"
+    updated_by: "Codex / modular-monolith-restructure session"
   "scripts/check.py":
     created_at: "2026-11-14T11:56:05+05:30"
     created_by: "Codex"

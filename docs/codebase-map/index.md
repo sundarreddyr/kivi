@@ -1,19 +1,20 @@
 ---
 created_at: "2026-11-16T14:29:54+05:30"
 created_by: "Codex / documentation-layout session"
-updated_at: "2026-11-16T14:29:54+05:30"
-updated_by: "Codex / documentation-layout session"
+updated_at: "2026-11-30T08:08:00+05:30"
+updated_by: "Codex / modular-monolith-restructure session"
 ---
 
 # Codebase navigation
 
-Owner: Senior Engineer. Status: observed scaffold only; no new feature scope or architecture is accepted. Read when locating code relevant to an owner-defined spec. Documentation indexes are required within docs/, not every Java/package/source directory. Root README and AGENTS route here; no root index is needed.
+Owner: Senior Engineer. Status: owner-authorized source layout; no product behavior is implied. Read when locating code relevant to an owner-defined spec. Documentation indexes are required within docs/, not every Java/package/source directory. Root README and AGENTS route here; no root index is needed.
 
 ## Observed paths
 | Path from repository root | Current contents / when to inspect |
 | --- | --- |
-| apps/backend/ | Existing Quarkus/Maven application scaffold; inspect for application wiring tasks. |
-| modules/kitchen/ | Existing Java module scaffold; do not assume it owns a future feature until an accepted spec defines ownership. |
+| common/ | `ai.kivi:kivi-common`; shared bootstrap and existing `ai.kivi.common.persistence` mappings. |
+| kitchen/ | `ai.kivi:kivi-kitchen`; Kitchen module package and independent Quarkus dev configuration. |
+| wardrobe/ | `ai.kivi:kivi-wardrobe`; Wardrobe module package and independent Quarkus dev configuration. |
 | pom.xml | Existing reactor/dependency configuration; inspect for build concerns. |
 | scripts/check.py | Existing module/XML/local-link validation. |
 

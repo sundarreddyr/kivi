@@ -1,8 +1,8 @@
 ---
 created_at: "2026-11-16T12:49:36+05:30"
 created_by: "Codex / primary implementation session"
-updated_at: "2026-11-16T12:49:36+05:30"
-updated_by: "Codex / primary implementation session"
+updated_at: "2026-11-16T18:16:01+05:30"
+updated_by: "Codex / Advisor-and-Java-style session"
 ---
 
 # Engineering roles and escalation
@@ -14,3 +14,5 @@ Use distinct agent sessions/identities where tools permit. Delegate bounded resp
 During implementation, consult Advisor for doubts, ambiguous instructions, contradictory evidence, scope mismatch, or an anomaly. Record question, evidence, alternatives, response and disposition in the plan. Count at most two resolution cycles for the same unresolved issue. If still unresolved, stop dependent work, mark a blocker, and wait for owner input. Do not reset the counter in a new session. Unaffected authorized work may continue. No per-file reviewer loop.
 
 Review feedback may trigger fixes and a refreshed final review. Reviewers identify severity, path/location, reproducible evidence, consequence, and requested resolution; distinguish blockers from suggestions.
+
+Advisor review MUST follow the [detailed code-review criteria](0013-advisor-code-review.md), including the mandatory Java style policy when Java is affected.
