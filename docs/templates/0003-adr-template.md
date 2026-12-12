@@ -1,25 +1,19 @@
----
-created_at: "2026-11-16T12:49:36+05:30"
-created_by: "Codex / primary implementation session"
-updated_at: "2026-11-16T12:49:36+05:30"
-updated_by: "Codex / primary implementation session"
----
+# ADR-<id> — <decision>
 
-# Architecture decision template
+<Owner> · <proposed / accepted / rejected / superseded> · <related spec or milestone>
 
-ID: <qualified ADR ID>. Status: proposed / accepted / rejected / superseded.
-Owner: <identity>. Spec: <link>. Advice: <Advisor and owner evidence>.
+## Context and options
 
-## Context and constraints
-<Why a consequential decision is necessary.>
+<Which constraint or acceptance criterion drives this choice? Compare viable options and trade-offs.>
 
-## Alternatives and tradeoffs
-<Serious options, advantages, costs and uncertainty.>
+## Decision
 
-## Decision and consequences
-<Choice, rationale, risks, validation and revisit trigger.>
+<Choice and rationale. Give the deciding person, date and approval link, or mark pending. Link any superseded or replacement decision.>
 
-Supersedes: <link or none>. Superseded by: <link or none>.
+## Design details if needed
 
-- [ ] Relevant advice and acceptance evidence linked.
-- [ ] Architecture/index updated where applicable.
+<Boundaries, data flow, dependencies, contracts, state changes and failure paths. Include recovery or migration details if relevant.>
+
+## Consequences
+
+<Risks, validation, when to revisit and links to relevant reviews or architecture guidance.>

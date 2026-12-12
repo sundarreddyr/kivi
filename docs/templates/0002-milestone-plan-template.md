@@ -1,44 +1,25 @@
----
-created_at: "2026-11-16T12:49:36+05:30"
-created_by: "Codex / primary implementation session"
-updated_at: "2026-11-16T14:25:21+05:30"
-updated_by: "Codex / pointer-instructions session"
----
+# PLAN-<id> — <goal>
 
-# Milestone plan template
+<Owner> · <draft / active / blocked / completed> · <spec link and acceptance IDs>
 
-ID: PLAN-<number>. Spec: <link/acceptance IDs>. Status: draft / active / blocked / completed.
-Started by: <actual actor + role>. Started at: <IST>. Owner: <identity>.
+## Scope and dependencies
 
-## Goal, scope, non-goals and dependencies
-<One spec milestone; list prerequisite plans and independently workable PRs.>
+<What ships, what is excluded and which prerequisites must be met?>
 
-## Acceptance, tests and recovery
-- [ ] AC mapping and independently observable results specified. Evidence: <pending>.
-- [ ] Red/green evidence and QA cases planned. Evidence: <pending>.
-- [ ] Rollback/recovery steps and observable recovery check specified, or N/A justified.
-- [ ] Migration backward compatibility, data preservation and forward repair addressed, or N/A justified.
+## PR sequence
 
-## Recovery procedure and migration safety
-Trigger/stop condition: <observable failure>. Recovery actor: <identity/role>.
-Procedure/prerequisites: <concrete rollback or forward-repair steps, irreversible effects and authorization>.
-Recovery verification: <command/scenario, expected observation, data-preservation evidence>.
-Migration safety: <old/new compatibility, rollout order, backup/restore requirements, partial failure and forward repair; or justified N/A>.
-Procedure status: <planned / rehearsed with evidence; never equate documentation with tested recovery>.
-
-## Evidence identity
-<Record base SHA, candidate scope and reproducible content/status digest including new files, then actual tested commit SHA and relevant environment. Refresh affected evidence after edits. See [revision-bound evidence](../agent-workflows/0011-revision-bound-evidence.md) and adjust relative links when copying into an active milestone directory.>
-
-## PR units
-| PR record | Goal | Base/dependencies | Expected paths/count | Acceptance | Status |
+| PR link | Goal and acceptance IDs | Base and dependencies | Expected paths and count | Checks and expected result | Status |
 | --- | --- | --- | --- | --- | --- |
-| <link> | <goal> | <base> | <paths; <=20> | <IDs> | <pending> |
+| <PR> | <outcome> | <base> | <scope> | <command or scenario> | <state> |
+
+## Recovery
+
+<When to stop, who acts, prerequisites, impact, rollback or forward repair and how to verify preserved data. Distinguish planned and rehearsed steps. For migrations include compatibility, rollout order, partial failure and restore.>
 
 ## Completion
-- [ ] Every PR checklist and exact-candidate evidence linked.
-- [ ] Unrelated findings recorded; blockers resolved.
-- [ ] Docs/metadata current; QA and Advisor outcomes recorded.
-- [ ] Commit/push actors and IST times in PR records.
-- [ ] Work-log and at-most-five-line handover updated.
 
-Work log: <work-log.md>. Decisions: <links>. Failed approaches: <links>.
+<Link the PR results and decisions. Resolve blockers and review documentation and CI readiness at milestone close.>
+
+## Handover if needed
+
+<Keep only the latest resumable context, up to five lines. Include changes still in progress, relevant links, blockers or unsuccessful approaches worth knowing and the next action. Point STATUS.md here.>

@@ -1,48 +1,21 @@
----
-created_at: "2026-11-16T12:49:36+05:30"
-created_by: "Codex / primary implementation session"
-updated_at: "2026-11-16T18:16:20+05:30"
-updated_by: "Codex / Advisor-and-Java-style session"
----
+# PR-<id> — <change>
 
-# Proposed PR record template
+<Spec and milestone links or authorized scope> · <acceptance IDs> · <status>
 
-When copying this template into a milestone directory, adjust relative links to their final locations.
+## Candidate
 
-ID: <plan-qualified PR unit>. Plan/spec: <links>. Status: planned / implementing / review / blocked / committed / merged.
-Implementer / QA / Advisor: <actual identities, distinct review actor>. Base SHA: <sha>.
-Candidate diff/content digest: <digest with reproducible command/scope covering new file contents and deletion/rename status>. Paths/count: <list/count>.
-21–25 exception: <workable-unit justification + Advisor evidence, or N/A>.
+<Base revision, changed paths and count. Include Architect agreement for a path exception. Link the PR discussion or review handoff for final evidence.>
 
-## Checklist
-- [ ] Acceptance and independently workable scope verified.
-- [ ] Recovery triggers/steps, post-recovery checks and migration safety reviewed; evidence or justified N/A linked.
-- [ ] TDD/unit evidence, independent QA and relevant pre-commit checks linked.
-- [ ] API contracts synchronized or N/A explained.
-- [ ] Metadata/docs/logs current; unrelated findings captured.
-- [ ] Security ignore/tracked-path check passed.
-- [ ] Enforcement readiness reviewed.
-- [ ] Independent Advisor [code-review checklist](../agent-workflows/0013-advisor-code-review.md) completed with evidence/N/A; comments recorded and blockers resolved.
-- [ ] Changed Java follows [Google Java Style](../agent-workflows/0014-google-java-style.md); formatter/manual review evidence and limitations recorded.
-- [ ] Approved candidate unchanged before commit; subsequent edits trigger relevant review/check refresh.
-- [ ] Actual committer/author, SHA and IST time recorded after commit.
-- [ ] Full integration/regression post-commit results linked, or actual absence/blocker stated.
-- [ ] Push actor/time, remote CI and exact merge-candidate checks linked when performed.
+## Verification
 
-## Advisor outcome
-Outcome: <APPROVE / REQUEST_CHANGES / BLOCKED>. Reviewed candidate/scope: <identity/paths>.
-Executed checks: <commands/results or none>. Missing verification: <limitations>.
-<Static review success is not runtime success or permission to bypass mandatory verification.>
+Dev records the tree ID and results together. If this file is under review, fill in the table in the linked discussion or handoff instead. Include material gaps, environment details and recovery results.
 
-## Advisor comments
-| Severity | Path/location | Evidence/consequence | Requested fix | Disposition |
-| --- | --- | --- | --- | --- |
-| <level> | <path> | <evidence> | <action> | <pending> |
+| Role and identity | Result | Supporting evidence |
+| --- | --- | --- |
+| Dev | <checks and readiness> | <commands, expected vs actual, regression and formatting checks as applicable> |
+| QA | <PASS / FAIL / BLOCKED> | <independent scenarios, observations and gaps> |
+| Architect | <APPROVE / REQUEST_CHANGES / BLOCKED> | <whole-PR review of Dev and QA, findings, resolutions and remaining risk> |
 
-## Commit and push audit
-| Action | Actor | IST time | Revision | Command/result evidence |
-| --- | --- | --- | --- | --- |
-| <commit/push/test> | <actual> | <timestamp> | <sha> | <link> |
+## Delivery
 
-## Escalation
-<Same issue: attempt 1, attempt 2, then owner blocker; preserve across sessions.>
+<When performed, link the commit, post-commit tests, push, CI and merge results. Include any recovery outcome.>

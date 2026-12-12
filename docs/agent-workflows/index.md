@@ -1,31 +1,33 @@
----
-created_at: "2026-11-16T12:49:36+05:30"
-created_by: "Codex / primary implementation session"
-updated_at: "2026-11-30T08:32:08+05:30"
-updated_by: "Codex / Pi harness alignment session"
----
-
 # Agent workflows
 
-Owner: Senior Engineer; QA/Advisor review. Read only the workflow/template relevant to the assigned task. Workflows are normative instructions; templates are reusable forms, not active product records.
+Start with [AGENTS.md](../../AGENTS.md) and the assigned profile. Read the guide for the current task and follow its relevant links. These guides supersede the numbered workflows.
 
-- [0001-start-here](0001-start-here.md)
-- [0002-spec-and-milestone-planning](0002-spec-and-milestone-planning.md)
-- [0003-engineering-and-escalation](0003-engineering-and-escalation.md)
-- [0004-pr-review-and-commit](0004-pr-review-and-commit.md)
-- [0005-testing-and-qa](0005-testing-and-qa.md)
-- [0006-api-contracts](0006-api-contracts.md)
-- [0007-session-handover](0007-session-handover.md)
-- [0008-findings-management](0008-findings-management.md)
-- [0009-documentation-maintenance](0009-documentation-maintenance.md)
-- [0010-audit-and-file-metadata](0010-audit-and-file-metadata.md)
+Use [engineering practices](engineering-practices.md) for coding conventions and PR review. Development and review workflows define responsibilities and handoffs.
 
-- [0011-revision-bound-evidence](0011-revision-bound-evidence.md)
-- [0012-recovery-and-outcome-checks](0012-recovery-and-outcome-checks.md)
+| Task | Who | Hand off |
+| --- | --- | --- |
+| [Plan](planning.md) | Architect | Scope, acceptance, PR sequence and decisions for the owner |
+| [Develop](development.md) | Dev | Implementation, unit tests and candidate identity |
+| [Verify](verification.md) | QA | Independent results for the combined candidate |
+| [Review](review.md) | Architect | Decision on both Dev and QA work |
+| [Deliver](delivery.md) | Dev | Authorized Git actions, results and recovery status |
 
-- [0013-advisor-code-review](0013-advisor-code-review.md)
-- [0014-google-java-style](0014-google-java-style.md)
+## Handoffs
 
-- [0015-project-directories](0015-project-directories.md)
+Use separate sessions and one writer per file. Dev maintains the PR record. QA returns independent results and the read-only Architect returns a whole-PR decision. Dev preserves both verdicts with attribution. Anyone who authored changes or performed QA cannot approve them. Report BLOCKED if independence is unavailable. Keep [restricted findings](development.md#findings) local.
 
-- [0016-pi-resources](0016-pi-resources.md)
+Consult Architect for uncertainty, contradictions, unexpected behavior or scope mismatch. After two unresolved attempts across sessions, stop affected work and ask the owner. Pass on the blocker and what was tried. Continue unrelated authorized work.
+
+## Pi and Codex
+
+Start `pi` at the repository root. After project trust, use `/reload` for changes. Shortcuts expand in the current session. They do not spawn agents or restrict permissions.
+
+- `/architect plan <goal>` is the default. Use `/architect consult <question>` or `/architect review <candidate and evidence>` in that session.
+- Use `/dev <approved PR unit>` and `/qa <scope and candidate>` in their own sessions.
+- For a persistent role, run `pi --name dev --append-system-prompt .pi/agents/dev.md` with `dev`, `architect` or `qa` in both positions. In Codex, assign the same profile in separate conversations or delegations.
+
+Keep [personal preferences](https://docs.pi.dev/latest/configuration) in `~/.pi/agent/`. Kivi's prompts, profiles and optional `/skill:kivi-workflow` work without personal extensions.
+
+## Maintaining these guides
+
+Dev maintains this directory with QA and Architect review. Use descriptive lowercase kebab-case filenames without numeric prefixes. Omit per-file audit headers, including on this index. [PR evidence](delivery.md) still applies.
