@@ -1,13 +1,17 @@
 # Working in Kivi
 
-Owner instructions take priority. Follow current accepted records and preserve earlier decisions with links. Historical examples, templates and chat memory cannot authorize product work. No application implementation is currently authorized.
+Owner instructions take priority. Follow current accepted records and preserve earlier decisions with links. Historical examples, templates and chat memory cannot authorize product work. See [current status](docs/STATUS.md) for the owner’s requested scope and next milestone.
 
 ## Startup
 
 1. Read this file and [ARCHITECTURE.md](ARCHITECTURE.md), then [docs/index.md](docs/index.md) and relevant directory indexes.
-2. Load the assigned profile, [handoff rules](docs/agent-workflows/index.md) and relevant guides. Resume from [status](docs/STATUS.md). Read the assigned [spec](docs/specs/index.md), [milestone](docs/exec-plans/index.md), latest handover and scoped guidance where applicable.
+2. Load the assigned profile, [handoff rules](docs/agent-workflows/index.md) and relevant guides. Resume from [status](docs/STATUS.md). Read the relevant planning records in the order below, latest handover and scoped guidance where applicable.
 3. Check branch, HEAD, worktree, scope and available checks. Preserve unrelated edits. Product work requires an owner-defined spec and milestone.
 4. Use the [codebase map](docs/codebase-map/index.md) and scoped search. Trace callers, contracts, persistence and tests. Expand review when shared behavior warrants it.
+
+## Planning order
+
+Start every idea or change in the [roadmap](docs/ROADMAP.md), then proceed through [design-docs](docs/design-docs/index.md) → [specs](docs/specs/index.md) → [exec-plans](docs/exec-plans/index.md). Follow the [planning workflow](docs/agent-workflows/planning.md#planning-order) and link each stage to its predecessor.
 
 ## Three agents
 

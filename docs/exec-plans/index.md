@@ -1,5 +1,5 @@
 # Milestone plans
 
-[Active](active/index.md) · [Completed](completed/index.md) · [Plan template](../templates/0002-milestone-plan-template.md)
+[Active](active/index.md) · [Completed](completed/index.md) · [Plan template](../templates/milestone-plan-template.md)
 
-Follow the [planning workflow](../agent-workflows/planning.md).
+Start from a [specification](../specs/index.md) and link the acceptance criteria each milestone covers. Follow the [planning workflow](../agent-workflows/planning.md).

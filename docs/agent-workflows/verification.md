@@ -9,6 +9,7 @@ QA works independently of Dev. Derive expected outcomes from the accepted scope 
 3. For APIs, verify [both artifacts](development.md#api-contracts), positive, negative and compatibility cases. Include contract validation and collection execution results.
 4. Verify [recovery](planning.md#recovery), including preserved data. A backup alone cannot prove restoration. Flag unsafe migrations and missing mandatory recovery checks.
 5. For documentation, verify the requested guidance, examples, links and required evidence. Run `python3 scripts/check.py` and `git diff --check HEAD`. Check new untracked files separately. Structural checks cannot establish runtime behavior.
+6. For AI behavior, use the spec’s [evaluation cases](../evals/index.md) and scoring rules. Check actual stored state independently of the response, including any data that must stay unchanged.
 
 ## Report to Architect
 

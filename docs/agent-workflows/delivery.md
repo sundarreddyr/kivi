@@ -1,6 +1,6 @@
 # Delivery
 
-Dev owns the [PR record](../templates/0006-pr-review-template.md). Record meaningful results once, with the responsible reviewer and evidence. Confirm permission and remote state before committing, pushing or merging.
+Dev owns the [PR record](../templates/pr-review-template.md). Record meaningful results once, with the responsible reviewer and evidence. Confirm permission and remote state before committing, pushing or merging.
 
 ## Candidate identity
 

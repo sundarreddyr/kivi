@@ -8,14 +8,14 @@ A home where everyday chores take care of themselves, so you have more time for 
 
 Give every household one shared memory that can act on its behalf.
 
-Think of Kivi as a digital map of your home. It connects the people who live there, the things you own and the routines you follow. It remembers what’s already been done, anticipates what you’ll need next and handles the work you’ve entrusted to it.
+When plans change, someone has to remember what’s already done, work out what’s needed next and tell everyone involved. Kivi connects what it knows about the people, belongings and routines in your home so it can anticipate those needs and handle the work you’ve entrusted to it.
 
 ## What that looks like
 
 “My parents are staying with us next week.”
 
-That one update should be enough for Kivi to plan meals for two extra people, account for their preferences, check what’s in the kitchen and coordinate with the cook. When they leave, the usual routine resumes.
+That one update should be enough for Kivi to plan meals for two extra people, account for their preferences, check what’s in the kitchen and coordinate with the cook. You can skip the separate reminders and follow-ups. When your parents leave, the usual routine resumes.
 
-You decide what Kivi can handle on its own. It should bring you in only when it needs a decision or your approval.
+You decide what Kivi can handle on its own. When a choice needs your input or approval, Kivi asks before acting.
 
 [See where we’re starting](ROADMAP.md)

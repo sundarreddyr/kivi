@@ -14,8 +14,8 @@ def public_docs():
     yield from ROOT.glob("*.md")
     for folder, children, files in os.walk(DOCS):
         directory = Path(folder)
-        if directory == DOCS and "security" in children:
-            children.remove("security")
+        if directory == DOCS:
+            children[:] = [name for name in children if name not in {"security", "temp"}]
         yield directory / "index.md"
         for name in files:
             if name.endswith(".md") and name != "index.md":

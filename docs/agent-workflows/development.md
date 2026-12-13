@@ -17,6 +17,6 @@ Every API change updates `openapi.yaml` and `postman_collection.json` in the sam
 
 ## Findings
 
-Check for duplicates. Record unrelated bugs and debt individually with the [finding template](../templates/0005-finding-template.md) in [bugs](../findings/bugs/index.md) or [tech debt](../findings/tech-debt/index.md). Replan before expanding scope.
+Check for duplicates. Record unrelated bugs and debt individually with the [finding template](../templates/finding-template.md) in [bugs](../findings/bugs/index.md) or [tech debt](../findings/tech-debt/index.md). Replan before expanding scope.
 
 Keep security findings, identifiers, evidence, metadata and handovers exclusively in ignored `docs/security/`. Never force-add, unignore, upload, publish or copy them elsewhere. Public closure requires explicit owner approval and sanitization. Serious issues affecting acceptance block dependent work. Follow the [pre-commit checks](delivery.md#before-commit).

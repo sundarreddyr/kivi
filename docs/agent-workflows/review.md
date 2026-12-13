@@ -4,7 +4,7 @@ Architect reviews the complete proposed PR once ready, before commit. Review aga
 
 ## Review criteria
 
-Return findings and supporting evidence for applicable areas to Dev. Explain material gaps. Dev records the verdict in the [PR record](../templates/0006-pr-review-template.md).
+Return findings and supporting evidence for applicable areas to Dev. Explain material gaps. Dev records the verdict in the [PR record](../templates/pr-review-template.md).
 
 | Area | What to verify |
 | --- | --- |
@@ -16,7 +16,7 @@ Return findings and supporting evidence for applicable areas to Dev. Explain mat
 | System impact | Callers, API compatibility, data integrity, migrations, recovery, idempotency and external effects |
 | Trust boundaries | Inputs, permissions and sensitive data. For model or tool execution also check prompt injection, tool access, approvals and evaluations. Keep [restricted evidence](development.md#findings) local. |
 
-Check dependencies, imports and APIs against actual artifacts or primary sources. Review agent-written code in full. For reproducible outputs, inspect the generator and justify representative sampling. Disclose partial coverage and obtain complementary qualified review before approval. Verify claimed checks and environment. Apply [engineering practices](engineering-practices.md#reviewing-a-pr) and the [Google review reference](../references/0002-google-code-review-guidelines.md).
+Check dependencies, imports and APIs against actual artifacts or primary sources. Review agent-written code in full. For reproducible outputs, inspect the generator and justify representative sampling. Disclose partial coverage and obtain complementary qualified review before approval. Verify claimed checks and environment. Apply [engineering practices](engineering-practices.md#reviewing-a-pr) and the [Google review reference](../references/google-code-review-guidelines.md).
 
 ## Decision
 
