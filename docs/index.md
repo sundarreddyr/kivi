@@ -4,7 +4,7 @@
 | --- | --- |
 | Understand the product | [Vision](VISION.md) · [Roadmap](ROADMAP.md) |
 | Resume work | [Current status](STATUS.md) · [Codebase map](codebase-map/index.md) |
-| Define a change | [Roadmap](ROADMAP.md) → [Design](design-docs/index.md) → [Specs](specs/index.md) → [Plans](exec-plans/index.md) |
+| Define a change | [Roadmap](ROADMAP.md) → [Design](design-docs/index.md) → [Specs and their PR plans](specs/index.md) |
 | Work on a change | [Workflows](agent-workflows/index.md) · [Templates](templates/index.md) |
 | Evaluate AI behavior | [Evaluation cases and datasets](evals/index.md) |
 | Review and maintain | [Engineering practices](agent-workflows/engineering-practices.md) · [Findings](findings/index.md) · [References](references/index.md) |

@@ -11,7 +11,7 @@ Owner instructions take priority. Follow current accepted records and preserve e
 
 ## Planning order
 
-Start every idea or change in the [roadmap](docs/ROADMAP.md), then proceed through [design-docs](docs/design-docs/index.md) → [specs](docs/specs/index.md) → [exec-plans](docs/exec-plans/index.md). Follow the [planning workflow](docs/agent-workflows/planning.md#planning-order) and link each stage to its predecessor.
+Start every idea or change in the [roadmap](docs/ROADMAP.md), then proceed through [design-docs](docs/design-docs/index.md) → [specs](docs/specs/index.md) → that spec’s `plans/` PR files. Follow the [planning workflow](docs/agent-workflows/planning.md#planning-order) and link each stage to its predecessor.
 
 ## Three agents
 
@@ -35,7 +35,7 @@ Start `pi` from the repository root. [Pi and Codex setup](docs/agent-workflows/i
 
 ## Files and documentation
 
-Keep documentation under `docs/` except the four root files `AGENTS.md`, `ARCHITECTURE.md`, `CLAUDE.md` and `README.md`. Maintain documentation directory indexes. Root and per-package source indexes are unnecessary.
+Keep documentation under `docs/` except the four root files `AGENTS.md`, `ARCHITECTURE.md`, `CLAUDE.md` and `README.md`. Maintain documentation directory indexes. In spec directories, `spec.md` and its PR table replace duplicate indexes for the spec and `plans/`; follow the [spec layout](docs/specs/index.md#structure-and-numbering). Root and per-package source indexes are unnecessary.
 
 Use Git for history. Skip per-file audit headers and metadata registries. [Record each decision or result once](docs/agent-workflows/planning.md#what-to-record) and link to it. Keep workflow filenames descriptive and unnumbered. Follow [record numbering](docs/agent-workflows/planning.md#record-names) for specs, plans and decisions.
 

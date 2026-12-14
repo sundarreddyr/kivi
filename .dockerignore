@@ -1,0 +1,9 @@
+**
+!pom.xml
+!core/pom.xml
+!kitchen/pom.xml
+!wardrobe/pom.xml
+!shopping/pom.xml
+!capture/pom.xml
+!app/pom.xml
+!app/src/main/resources/application.properties

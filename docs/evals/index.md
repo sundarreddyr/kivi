@@ -16,7 +16,7 @@ Use synthetic or sanitized examples. Keep real household recordings and personal
 
 ## Shared list examples
 
-These illustrate the [proposed design](../design-docs/0001-shared-household-list.md). The [draft specs](../specs/index.md) still need acceptance criteria.
+These illustrate the [proposed design](../design-docs/0003-shared-household-list.md). The [draft specs](../specs/index.md) still need acceptance criteria.
 
 | Starting state | Input | Expected interpretation or response | Check in stored records |
 | --- | --- | --- | --- |

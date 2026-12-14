@@ -1,6 +1,6 @@
 # Delivery
 
-Dev owns the [PR record](../templates/pr-review-template.md). Record meaningful results once, with the responsible reviewer and evidence. Confirm permission and remote state before committing, pushing or merging.
+Dev owns the PR plan in the parent spec’s `plans/` directory and adds [review and delivery evidence](../templates/pr-review-template.md) to that same file. Record meaningful results once, with the responsible reviewer and evidence. Confirm permission and remote state before committing, pushing or merging.
 
 ## Candidate identity
 
@@ -25,7 +25,7 @@ Keep `main` and `dev` permanent. Use lowercase `<type>/<short-description>` for 
 
 ## Session handover
 
-Start at [status](../STATUS.md). When someone must resume unfinished work, update the milestone’s handover or existing work log. Before a milestone exists, use the relevant spec or design section. Point status to that record.
+Start at [status](../STATUS.md). When someone must resume unfinished work, update the parent `spec.md` handover and link the current PR plan. Before a spec exists, use the relevant design section. Point status to that record.
 
 Keep it to five lines covering the revision and pending scope, progress, decision or evidence links, blockers and next action. Include unsuccessful attempts only if they affect the next step. Skip action histories, session timestamps and separate log files. Report routine edits and checks in the final response.
 

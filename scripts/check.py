@@ -16,7 +16,14 @@ def public_docs():
         directory = Path(folder)
         if directory == DOCS:
             children[:] = [name for name in children if name not in {"security", "temp"}]
-        yield directory / "index.md"
+        relative = directory.relative_to(DOCS)
+        parts = relative.parts
+        is_spec = (len(parts) >= 2 and parts[0] == "specs"
+                   and re.fullmatch(r"\d{4}-[a-z0-9]+(?:-[a-z0-9]+)*", parts[1]))
+        if is_spec and len(parts) == 2:
+            yield directory / "spec.md"
+        elif not (is_spec and parts[2:] == ("plans",)):
+            yield directory / "index.md"
         for name in files:
             if name.endswith(".md") and name != "index.md":
                 yield directory / name

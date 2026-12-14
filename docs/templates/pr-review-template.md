@@ -1,6 +1,8 @@
-# PR-<id> — <change>
+# PR-<number> — <change>
 
-<Spec and milestone links or authorized scope> · <acceptance IDs> · <status>
+<Parent spec link or authorized scope> · <acceptance IDs> · <link to delivery status in spec.md>
+
+<Use the spec-local PR number (01, 02, etc.). Add these sections inside the PR plan itself; do not create a separate evidence file.>
 
 ## Candidate
 

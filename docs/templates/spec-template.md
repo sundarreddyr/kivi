@@ -1,6 +1,6 @@
 # SPEC-<id> — <user outcome>
 
-<draft / accepted / superseded> · <design link>
+<draft / accepted / superseded> · Delivery: <not started / active / blocked / deferred / completed> · <design link>
 
 <In one or two sentences, who needs what, in which situation, and what should change for them?>
 
@@ -28,6 +28,16 @@ Owner · <name> · Approval · <pending or owner decision link>
 
 <What remains unresolved, who can decide and which design records explain prior choices?>
 
-## Milestones
+## Delivery
 
-<Link each plan and its acceptance IDs. Follow the plan’s PR links for verification.>
+<Describe the milestone outcome and prerequisites. Keep delivery status here, not in separate status folders or indexes.>
+
+| PR plan | Acceptance IDs | Base and dependencies | Status |
+| --- | --- | --- | --- |
+| <plans/PR-01-name.md; continue PR-02, PR-03 within this spec> | <AC IDs> | <revision and predecessor> | <planned / active / blocked / completed> |
+
+<Shared setup or recovery may be recorded here once and linked from each PR plan.>
+
+## Handover (only when needed)
+
+<Up to five lines: revision, current PR, evidence, blocker and next action. Point STATUS.md here.>

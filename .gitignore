@@ -8,6 +8,7 @@ target/
 .env
 .env.*
 !.env.example
+/prod-ca-2021.crt
 local-data/
 *.log
 
