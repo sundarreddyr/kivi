@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@be666c2fcd27ec809703dec50e508c2fdc7f6654 # v5.2.0
+        with:
+          distribution: temurin
+          java-version: '25'
+          overwrite-settings: false
+      - name: Check documentation and scripts
+        run: |
+          python3 scripts/check.py
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Verify Maven reactor
+        run: mvn -B -ntp -Dquarkus.analytics.disabled=true clean verify
+      - name: Exercise module boundary fixtures
+        run: python3 scripts/verify_module_boundaries.py
+      - name: Build container
+        run: docker build -t kivi:ci .
+      - name: Smoke-test container on an assigned port
+        shell: bash
+        run: |
+          container=$(docker run --detach -e PORT=18080 -p 127.0.0.1::18080 kivi:ci)
+          cleanup() {
+            docker stop --time 15 "$container" >/dev/null 2>&1 || true
+            docker rm -f "$container" >/dev/null 2>&1 || true
+          }
+          trap cleanup EXIT
+          address=$(docker port "$container" 18080/tcp)
+          for attempt in {1..30}; do
+            if status=$(curl --noproxy '*' --silent --max-time 2 --output /dev/null \
+                --write-out '%{http_code}' "http://$address/") && [[ "$status" == 404 ]]; then
+              exit 0
+            fi
+            sleep 1
+          done
+          echo "Expected HTTP 404 from the container on PORT=18080" >&2
+          docker logs "$container" || true
+          exit 1
