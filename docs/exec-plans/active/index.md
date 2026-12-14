@@ -1,12 +1,6 @@
----
-created_at: "2026-11-16T12:49:36+05:30"
-created_by: "Codex / primary implementation session"
-updated_at: "2026-11-22T20:46:28+05:30"
-updated_by: "Pi coding assistant / spec-planning session"
----
-
 # Active milestone plans
 
-Owner: Senior Engineer. Status: first milestone drafted under the owner's planning authorization; implementation approval pending. Each plan implements one spec milestone and carries its work-log and PR evidence.
+The owner requested both [milestones](../index.md). The plans are drafts pending review.
 
-- [PLAN-0001 — Existing entity schema and CRUD](0001-household-user-crud/index.md): draft, blocked on spec decisions before implementation.
+1. [PLAN-0002 — Modular foundation](0002-modular-foundation/index.md)
+2. [PLAN-0003 — Households and members](0003-households-and-members/index.md)

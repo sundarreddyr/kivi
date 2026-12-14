@@ -1,14 +1,7 @@
----
-created_at: "2026-11-14T11:56:05+05:30"
-created_by: "Codex"
-updated_at: "2026-11-30T08:08:00+05:30"
-updated_by: "Codex / modular-monolith-restructure session"
----
+# Current status
 
-# Current handover
+**Planning checkpoint.** The owner requested the [modular foundation](specs/0005-modular-foundation.md) and [Core households and members](specs/0001-households-and-users.md) for the [shared list](ROADMAP.md). This checkpoint defines the [milestones and PRs](exec-plans/active/index.md). Implementation follows the reviewed specs and plans.
 
-1. Status: owner-authorized source restructuring is complete in the working tree; [SPEC-0001](specs/0001-household-user-crud.md) and [PLAN-0001](exec-plans/active/0001-household-user-crud/plan.md) remain drafts for CRUD/migration behavior.
-2. The flat reactor has `common`, `kitchen`, and `wardrobe` at its root with `ai.kivi` coordinates; existing persistence is now in `ai.kivi.common.persistence`. No schema or API behavior was enabled.
-3. Root `mvn test`/`mvn install -DskipTests` and direct dev-mode startup for all three modules have run; no commit/push occurred and independent QA/Advisor reviews remain pending.
-4. Next: resolve CRUD scope, removal, identity/permissions, database/baseline and toolchain/contract decisions before behavior work. Full evidence: [work log](exec-plans/active/0001-household-user-crud/work-log.md) and [local startup](development/0001-local-startup.md).
-5. Cart/order/voice remain follow-on specs; migration recovery rehearsal and independent QA/Advisor reviews are pending.
+**Next step.** Review the [toolchain and module boundaries](design-docs/0002-modular-monolith.md) for [PR-0006](exec-plans/active/0002-modular-foundation/0006-root-build.md). Resolve the [household questions](specs/0001-households-and-users.md#open-questions-and-decisions) before the affected work.
+
+<!-- During active work, link the milestone and latest PR or handover. State the blocker, if any, and next action. -->

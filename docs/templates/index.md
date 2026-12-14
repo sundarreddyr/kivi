@@ -1,18 +1,18 @@
----
-created_at: "2026-11-16T12:49:36+05:30"
-created_by: "Codex / primary implementation session"
-updated_at: "2026-11-16T12:49:36+05:30"
-updated_by: "Codex / primary implementation session"
----
-
 # Templates
 
-Owner: Senior Engineer; QA/Advisor review. Read only the workflow/template relevant to the assigned task. Workflows are normative instructions; templates are reusable forms, not active product records.
+Keep the vision stable. Follow the [planning order](../agent-workflows/planning.md#planning-order) for each change. Update the existing record or copy the relevant template, replace its prompts and remove unused sections. Check [record numbering](../agent-workflows/planning.md#record-names) before creating a file.
 
-- [0001-spec-template](0001-spec-template.md)
-- [0002-milestone-plan-template](0002-milestone-plan-template.md)
-- [0003-adr-template](0003-adr-template.md)
-- [0004-design-template](0004-design-template.md)
-- [0005-finding-template](0005-finding-template.md)
-- [0006-pr-review-template](0006-pr-review-template.md)
-- [0007-session-log-template](0007-session-log-template.md)
+| Template | Question it answers | Destination under `docs/` |
+| --- | --- | --- |
+| [Vision](vision-template.md) | Whose daily life improves, and how? | [VISION.md](../VISION.md) |
+| [Roadmap](roadmap-template.md) | What outcome comes first and what can wait? | [ROADMAP.md](../ROADMAP.md) |
+| [Design or ADR](adr-template.md) | How could this work and why choose this approach? | [design-docs/](../design-docs/index.md) |
+| [Spec](spec-template.md) | What behavior can someone verify independently? | [specs/](../specs/index.md) |
+| [Execution plan](milestone-plan-template.md) | How do we deliver, verify and recover one milestone? | [exec-plans/active/](../exec-plans/active/index.md)`<id>-<milestone>/plan.md` |
+
+- **Vision and roadmap** — After copying, change `../ROADMAP.md` to `ROADMAP.md` and `../VISION.md` to `VISION.md`. Keep the roadmap within two prose lines and five bullets. Link each outcome to its design once available.
+- **Design or ADR** — Use the full template to explore a design. For an architecture decision record (ADR), keep the context, decision and consequences. A proposal can become the decision record in place.
+- **Spec** — Start a draft with just the title, status, design link and description. Expand it with the owner before planning delivery.
+- **Execution plan** — Update progress in the PR table. Keep verification and delivery evidence in [PR records](pr-review-template.md) alongside the plan. Record unrelated bugs and debt individually using the [finding template](finding-template.md).
+
+The [workflows](../agent-workflows/index.md) define responsibilities and required checks. See the [research notes](../references/planning-and-delivery.md) for the practices behind these templates.

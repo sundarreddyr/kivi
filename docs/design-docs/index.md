@@ -1,12 +1,8 @@
----
-created_at: "2026-11-16T12:49:36+05:30"
-created_by: "Codex / primary implementation session"
-updated_at: "2026-11-22T21:36:32+05:30"
-updated_by: "Pi coding assistant / household-memory-architecture session"
----
+# Design records
 
-# Cross-module design documents
+- [ADR-0001 — One shared household shopping list](0001-shared-household-list.md) · Proposed
+- [ADR-0002 — A modular monolith with Core household records](0002-modular-monolith.md) · Proposed
 
-Owner: Senior Engineer. Read for owner-supplied product vision, cross-module architecture proposals and consequential ADRs; each record states its authority and status. Use numbered records and link them from ARCHITECTURE.md. Module-specific decisions belong under docs/modules/<module>/ once a spec establishes the module. Archived decisions are not active.
+Start from the [roadmap](../ROADMAP.md). Use the [design and decision template](../templates/adr-template.md) to explain the approach and trade-offs before writing [specifications](../specs/index.md).
 
-- [Household memory: vision and proposed boundaries](0001-household-memory-vision.md): Kitchen and Wardrobe product direction; proposed modular monolith, dependency flow, shared database ownership and scoped agent documentation. Documentation only; implementation specs and independent review pending.
+Link accepted decisions from [architecture](../../ARCHITECTURE.md). When a decision changes, preserve the original rationale and link the old and new records both ways.

@@ -11,6 +11,9 @@ target/
 local-data/
 *.log
 
+# Temporary reference documents; review and remove when no longer needed.
+/docs/temp/
+
 # Local-only security findings, evidence, and security session records.
 # Never force-add; ignored paths are not an access-control boundary.
 /docs/security/
